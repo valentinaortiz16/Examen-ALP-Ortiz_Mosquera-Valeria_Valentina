@@ -1,0 +1,5 @@
+E001;Maria Mosquera;15;18;12
+E002;Francisco Mora;8;10;12
+E003;Amaia Cusme;20;18;19
+E004;Fiorella Mosquera;10;12;14
+E005;Pamela Bolaños;5;9;11
