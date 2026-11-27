@@ -1,0 +1,189 @@
+(Transcripcion de la ejecucion. Los decimales se muestran con coma porque la consola
+ esta en configuracion regional en espanol, como se ve en Ejecucion1.png y Ejecucion2.png.)
+
+Estudiantes recuperados: 5
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 1
+--- Registro de estudiante ---
+Codigo: E006
+Nombre completo: Sebastian Solis
+Calificacion 1 (0-20): 14
+Calificacion 2 (0-20): 15
+Calificacion 3 (0-20): 16
+Estudiante registrado correctamente.
+Promedio: 15,00 - Estado: APROBADO
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 1
+--- Registro de estudiante ---
+Codigo: E001
+Ese codigo ya esta registrado. Ingrese otro.
+Codigo: E001
+Ese codigo ya esta registrado. Ingrese otro.
+Codigo: E007
+Nombre completo: Valentina Ortiz
+Calificacion 1 (0-20): 25
+La calificacion debe estar entre 0 y 20.
+Calificacion 1 (0-20): -3
+La calificacion debe estar entre 0 y 20.
+Calificacion 1 (0-20): abc
+Ingrese un numero entero valido.
+Calificacion 1 (0-20): 12
+Calificacion 2 (0-20): 12
+Calificacion 3 (0-20): 12
+Estudiante registrado correctamente.
+Promedio: 12,00 - Estado: APROBADO
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 6
+Registros guardados en datos/estudiantes.txt (7).
+Hasta pronto.
+
+>>> Se cierra el programa y se vuelve a ejecutar (CP08) <<<
+
+Estudiantes recuperados: 7
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 2
+--- Listado de estudiantes ---
+E001     Maria Mosquera                15  18  12   Prom:  15,00   Max: 18  Min: 12  APROBADO
+E002     Francisco Mora                 8  10  12   Prom:  10,00   Max: 12  Min:  8  REPROBADO
+E003     Amaia Cusme                   20  18  19   Prom:  19,00   Max: 20  Min: 18  APROBADO
+E004     Fiorella Mosquera             10  12  14   Prom:  12,00   Max: 14  Min: 10  APROBADO
+E005     Pamela Bolaños                 5   9  11   Prom:   8,33   Max: 11  Min:  5  REPROBADO
+E006     Sebastian Solis               14  15  16   Prom:  15,00   Max: 16  Min: 14  APROBADO
+E007     Valentina Ortiz               12  12  12   Prom:  12,00   Max: 12  Min: 12  APROBADO
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 3
+--- Busqueda de estudiante ---
+Codigo a buscar: E001
+Codigo: E001
+Nombre: Maria Mosquera
+Calificaciones: 15, 18, 12
+Promedio: 15,00
+Nota maxima: 18
+Nota minima: 12
+Estado: APROBADO
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 3
+--- Busqueda de estudiante ---
+Codigo a buscar: E999
+No existe un estudiante con el codigo E999.
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 4
+--- Reporte academico ---
+Limite de aprobacion: 12.0
+Total de estudiantes: 7
+Aprobados: 5
+Reprobados: 2
+Promedio general del curso: 13,05
+Porcentaje de aprobados: 71,43%
+Promedio mas alto: Amaia Cusme (19,00)
+Promedio mas bajo: Pamela Bolaños (8,33)
+Estudiantes con promedio inferior al general:
+  E002 - Francisco Mora (10,00)
+  E004 - Fiorella Mosquera (12,00)
+  E005 - Pamela Bolaños (8,33)
+  E007 - Valentina Ortiz (12,00)
+Listado de mayor a menor promedio:
+  1. E003 - Amaia Cusme (19,00)
+  2. E001 - Maria Mosquera (15,00)
+  3. E006 - Sebastian Solis (15,00)
+  4. E004 - Fiorella Mosquera (12,00)
+  5. E007 - Valentina Ortiz (12,00)
+  6. E002 - Francisco Mora (10,00)
+  7. E005 - Pamela Bolaños (8,33)
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 9
+Opcion invalida. Ingrese un numero del 1 al 6.
+
+=====================================
+        SISTEMA AULALOGIC
+=====================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+=====================================
+Seleccione una opcion: 6
+Registros guardados en datos/estudiantes.txt (7).
+Hasta pronto.
